@@ -1,0 +1,62 @@
+[
+    {
+        "category": "Delivery & Product Quality",
+        "urgency": "High",
+        "summary": "Customer received product that was both damaged and delivered late.",
+        "sentiment": "Negative",
+        "customer_emotion": "Frustrated",
+        "root_cause": "Product damage likely occurred during transit due to inadequate packaging or mishandling by the carrier. Delivery delay suggests issues with logistics or carrier performance.",
+        "business_impact": "Loss of customer trust, potential for product return/refund, negative brand perception, and increased operational costs due to replacements/refunds.",
+        "recommended_action": "Issue a full refund or send a replacement product immediately. Investigate packaging procedures and review performance of the shipping carrier to prevent future damage and delays.",
+        "sentiment_score": -0.9,
+        "priority": "Critical"
+    },
+    {
+        "category": "Delivery & Packaging",
+        "urgency": "High",
+        "summary": "Customer received a product three days late with damaged packaging, leading to significant disappointment.",
+        "sentiment": "Negative",
+        "customer_emotion": "Disappointment",
+        "root_cause": "Ineffective logistics and handling leading to delayed delivery and inadequate packaging protection during transit.",
+        "business_impact": "Customer dissatisfaction, potential for churn, negative brand perception, and increased customer service costs.",
+        "recommended_action": "Apologize to the customer, offer a full refund or replacement for the damaged product, investigate the specific delivery carrier and packaging process to prevent future occurrences, and provide a goodwill gesture.",
+        "sentiment_score": -0.9,
+        "priority": "Critical"
+    },
+    {
+        "category": "Technical Issue",
+        "urgency": "High",
+        "summary": "Customer unable to complete payment due to consistent website crashes during the process.",
+        "sentiment": "Negative",
+        "customer_emotion": "Frustration",
+        "root_cause": "Website bug/malfunction affecting the payment processing functionality.",
+        "business_impact": "Potential for lost sales/revenue, negative customer experience, and damage to brand reputation.",
+        "recommended_action": "Immediately investigate and debug the website's payment gateway to prevent crashes and ensure a smooth transaction process.",
+        "sentiment_score": -0.9,
+        "priority": "Critical"
+    },
+    {
+        "category": "Product Quality",
+        "urgency": "Low",
+        "summary": "Customer is highly satisfied with the excellent product quality and would recommend it to others.",
+        "sentiment": "Positive",
+        "customer_emotion": "Satisfied",
+        "root_cause": "Superior product design, manufacturing, and quality control, leading to high product performance and customer satisfaction.",
+        "business_impact": "Enhanced brand reputation, increased customer loyalty, potential for new customer acquisition through positive word-of-mouth and recommendations.",
+        "recommended_action": "Maintain current product quality standards, encourage customer testimonials and reviews, consider using this feedback in marketing efforts.",
+        "sentiment_score": 0.95,
+        "priority": "Low"
+    },
+    {
+        "category": "Onboarding Experience",
+        "urgency": "Low",
+        "summary": "Customer reports a smooth, easy-to-understand, and functional onboarding experience.",
+        "sentiment": "Positive",
+        "customer_emotion": "Satisfied, Content, Pleased",
+        "root_cause": "Well-designed and executed onboarding process; clear instructions and reliable system functionality.",
+        "business_impact": "Increased customer satisfaction, positive initial impression, potentially higher customer retention rates, and positive word-of-mouth.",
+        "recommended_action": "Maintain current onboarding process. Document best practices from this successful experience to replicate or enhance other customer journeys. Consider gathering more specific feedback on what aspects were most helpful.",
+        "sentiment_score": 0.95,
+        "priority": "Low"
+    }
+]
